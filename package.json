@@ -1,0 +1,9 @@
+{
+  "name": "commit-msg-lint",
+  "version": "0.1.0",
+  "description": "lint commit messages against a convention",
+  "main": "index.js",
+  "bin": { "commit-msg-lint": "bin/cli.js" },
+  "license": "MIT",
+  "files": ["index.js", "bin", "lib"]
+}
